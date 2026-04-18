@@ -1,28 +1,29 @@
-import { Code2, Lightbulb, Rocket, Users } from "lucide-react";
+import { Code2, Database, BarChart2, Zap } from "lucide-react";
 
 const highlights = [
   {
+    icon: Database,
+    title: "Data Pipelines",
+    description:
+      "Designing scalable ETL/ELT pipelines to ingest, process, and clean data from multiple sources.",
+  },
+  {
+    icon: BarChart2,
+    title: "Analytics & BI",
+    description:
+      "Building dashboards and analytics-ready datasets that empower stakeholders to make data-driven decisions.",
+  },
+  {
     icon: Code2,
-    title: "Clean Code",
+    title: "Data Quality",
     description:
-      "Writing maintainable, scalable code that stands the test of time.",
+      "Implementing checks for freshness, completeness, gap detection, and anomaly detection to ensure reliable data.",
   },
   {
-    icon: Rocket,
-    title: "Performance",
+    icon: Zap,
+    title: "Automation & Web Scraping",
     description:
-      "Optimizing for speed and delivering lightning-fast user experiences.",
-  },
-  {
-    icon: Users,
-    title: "Collaboration",
-    description: "Working closely with teams to bring ideas to life.",
-  },
-  {
-    icon: Lightbulb,
-    title: "Innovation",
-    description:
-      "Staying ahead with the latest technologies and best practices.",
+      "Automating data extraction and transformation from APIs and web sources using Python, Selenium, and FastAPI.",
   },
 ];
 
@@ -31,70 +32,66 @@ export const About = () => {
     <section id="about" className="py-32 relative overflow-hidden">
       <div className="container mx-auto px-6 relative z-10">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
+
           {/* Left Column */}
           <div className="space-y-8">
             <div className="animate-fade-in">
               <span className="text-secondary-foreground text-sm font-medium tracking-wider uppercase">
-                About Me
+                About
               </span>
             </div>
 
             <h2 className="text-4xl md:text-5xl font-bold leading-tight animate-fade-in animation-delay-100 text-secondary-foreground">
-              Building the future,
+              Engineering data pipelines and dashboards
               <span className="font-serif italic font-normal text-white">
-                {" "}
-                one component at a time.
+                {" "}that empower decision-making.
               </span>
             </h2>
 
             <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
               <p>
-                I'm a passionate software engineer with over 5 years of
-                experience crafting digital products that make a difference. My
-                journey started with a curiosity for how things work on the web,
-                and it has evolved into a deep expertise in modern frontend
-                technologies.
+                I'm a Data Engineer & Analytics Engineer with experience building scalable data pipelines
+                and analytics solutions. I specialize in transforming raw and complex datasets into structured,
+                reliable data that supports business decision-making.
               </p>
+
               <p>
-                I specialize in React, Next.js, and TypeScript, building
-                everything from sleek landing pages to complex enterprise
-                applications. My approach combines technical excellence with a
-                keen eye for design and user experience.
+                My work focuses on data ingestion, ETL/ELT pipelines, and data quality using tools such as
+                Python, SQL, Databricks, and Dagster. I have worked with international trade, livestock,
+                and invoice data from multiple global sources.
               </p>
+
               <p>
-                When I'm not coding, you'll find me exploring new technologies,
-                contributing to open-source projects, or sharing knowledge with
-                the developer community.
+                I also design analytics-ready datasets and dashboards using Power BI, enabling stakeholders
+                to monitor performance, analyze trends, and make data-driven decisions with confidence.
               </p>
             </div>
 
             <div className="glass rounded-2xl p-6 glow-border animate-fade-in animation-delay-300">
               <p className="text-lg font-medium italic text-foreground">
-                "My mission is to create digital experiences that are not just
-                functional, but truly delightful — products that users love to
-                use and developers love to maintain."
+                "I build reliable and scalable data systems that transform complex
+                data into clear, actionable insights for better decision-making."
               </p>
             </div>
           </div>
 
-          {/* Right Column - Hilights */}
+          {/* Right Column - Highlights */}
           <div className="grid sm:grid-cols-2 gap-6">
             {highlights.map((item, idx) => (
               <div
                 key={idx}
-                className="glass p-6 rounded-2xl animate-fade-in"
+                className="glass p-6 rounded-2xl animate-fade-in hover:shadow-xl transition-shadow duration-300"
                 style={{ animationDelay: `${(idx + 1) * 100}ms` }}
               >
                 <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4 hover:bg-primary/20">
                   <item.icon className="w-6 h-6 text-primary" />
                 </div>
                 <h3 className="text-lg font-semibold mb-2">{item.title}</h3>
-                <p className="text-sm text-muted-foreground">
-                  {item.description}
-                </p>
+                <p className="text-sm text-muted-foreground">{item.description}</p>
               </div>
             ))}
           </div>
+
         </div>
       </div>
     </section>

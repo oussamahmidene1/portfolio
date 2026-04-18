@@ -4,35 +4,27 @@ import { useState } from "react";
 const testimonials = [
   {
     quote:
-      "Pedro is one of the most talented engineers I've worked with. His attention to detail and ability to translate complex requirements into elegant solutions is remarkable.",
-    author: "Sarah Chen",
-    role: "CTO, Tech Innovators Inc.",
+      "I had the pleasure of working closely with Oussama during his tenure as a Business Partnerships Manager. Oussama is a highly skilled professional with a solid grasp of project management, negotiation, and communication. His ability to effectively manage projects, navigate complex negotiations, and communicate clearly and persuasively make him a valuable asset to any team. I confidently recommend Oussama for any role where these qualities are valued and essential.",
+    author: "Amir Boujelben",
+    role: "Integration Engineer at AdDefend GmbH",
     avatar:
-      "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop",
+      "https://media.licdn.com/dms/image/v2/D4E03AQFV8CDUffJg9A/profile-displayphoto-scale_400_400/B4EZnshnLxIoAk-/0/1760609860180?e=1777507200&v=beta&t=dBWSVCim-jCKlyjr1UUq-9HE-YxbI22_7meOmwpQgMI",
   },
   {
     quote:
-      "Working with Pedro was a game-changer for our project. He delivered ahead of schedule with code quality that set a new standard for our team.",
-    author: "Michael Rodriguez",
-    role: "Product Manager, Digital Solutions",
+      "I worked with Oussama on building an AI model for HS code classification, and it was a great experience. He has strong skills in data engineering and machine learning, and he understands international trade data very well. He helped organize complex datasets and improve the model results. Oussama is a reliable and hardworking person, and I recommend him for roles in AI, data engineering, or trade analytics.",
+    author: "Mohamed Rokbeni",
+    role: "CEO & Founder at LogScale",
     avatar:
-      "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
+      "https://media.licdn.com/dms/image/v2/C4D03AQHW8ZIexlw3Ug/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1635718456052?e=1777507200&v=beta&t=0EzvnE-sg2pKUybbsM87td5pjG_BLx1RzGnNvRpd5JU",
   },
   {
     quote:
-      "Pedro's expertise in React and TypeScript helped us rebuild our entire frontend in record time. His architectural decisions continue to pay dividends.",
-    author: "Emily Watson",
-    role: "Engineering Lead, StartUp Labs",
+      "I supervised Oussama during his final year internship at Brainstack. He showed strong skills in Python, machine learning, and data processing, and built reliable web data extraction pipelines. Oussama is motivated, detail-oriented, and delivers quality work. I recommend him for roles in data science and data engineering.",
+    author: "Najemeddine Abdennour",
+    role: "Postdoctoral Researcher at BCBL",
     avatar:
-      "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop",
-  },
-  {
-    quote:
-      "Not only is Pedro technically brilliant, but he's also a fantastic communicator and team player. He elevated everyone around him.",
-    author: "David Kim",
-    role: "CEO, Innovation Hub",
-    avatar:
-      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop",
+      "https://media.licdn.com/dms/image/v2/D4E03AQG1lt81R4UsOw/profile-displayphoto-scale_400_400/B4EZxMgXhEK0Ak-/0/1770810085503?e=1777507200&v=beta&t=5mCUXZTfy-tU40jlYPswXsME3VHzKUeF9bn2byjmf4w",
   },
 ];
 

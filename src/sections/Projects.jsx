@@ -2,41 +2,40 @@ import { ArrowUpRight, Github } from "lucide-react";
 import { AnimatedBorderButton } from "@/components/AnimatedBorderButton";
 const projects = [
   {
-    title: "Fintech Dashboard",
+    title: "AI Web Automation & Data Extraction",
     description:
-      "A comprehensive financial analytics platform with real-time data visualization, portfolio management, and AI-powered insights.",
-    image: "/projects/project1.png",
-    tags: ["React", "Typescript", "NodeJS"],
-    link: "#",
-    github: "#",
+      "Developed automated web data extraction pipelines to support AI-driven agents. Designed preprocessing and feature engineering workflows using NLP techniques, and built machine learning models to improve web element detection and automation reliability. Containerized the entire pipeline for scalable and reproducible execution.",
+    image: "/projects/web_agent.png", // change if needed
+    tags: [
+      "Python",
+      "Selenium",
+      "Pandas",
+      "Scikit-learn",
+      "Keras",
+      "Docker",
+      "NLP"
+    ],
+    link: "/experience/brainstack",
+    github: "#", // or your repo if available
   },
   {
-    title: "E-Commerce Platform",
+    title: "Tunisia Bourse Intelligence Platform",
     description:
-      "A full-featured e-commerce solution with inventory management, payment processing, and analytics dashboard.",
-    image: "/projects/project2.png",
-    tags: ["Next.js", "Stripe", "PostgreSQL", "Tailwind"],
-    link: "#",
-    github: "#",
+      "Built an end-to-end data pipeline to collect and analyze Tunisia Stock Exchange data. Automated web scraping of market indicators and stock data, orchestrated ETL workflows with Dagster, and applied machine learning models to identify potential short-term stock opportunities. Delivered real-time investment signals to users via Telegram and built interactive dashboards for market monitoring and decision support.",
+    image: "/projects/TN_boursa.png",
+    tags: [
+      "Python",
+      "Dagster",
+      "Machine Learning",
+      "Web Scraping",
+      "Telegram API",
+      "Power BI",
+      "PostgreSQL"
+    ],
+    link: "/experience/bourse", // or "#" if you don’t have a page yet
+    github: "#"
   },
-  {
-    title: "AI Writing Assistant",
-    description:
-      "An intelligent writing tool powered by GPT-4, helping users create better content faster.",
-    image: "/projects/project3.png",
-    tags: ["React", "OpenAI", "Python", "FastAPI"],
-    link: "#",
-    github: "#",
-  },
-  {
-    title: "Project Management Tool",
-    description:
-      "A collaborative workspace for teams with real-time updates, task tracking, and integrations.",
-    image: "/projects/project4.png",
-    tags: ["Next.js", "Socket.io", "MongoDB", "Redis"],
-    link: "#",
-    github: "#",
-  },
+
 ];
 
 export const Projects = () => {
@@ -130,14 +129,6 @@ export const Projects = () => {
               </div>
             </div>
           ))}
-        </div>
-
-        {/* View All CTA */}
-        <div className="text-center mt-12 animate-fade-in animation-delay-500">
-          <AnimatedBorderButton>
-            View All Projects
-            <ArrowUpRight className="w-5 h-5" />
-          </AnimatedBorderButton>
         </div>
       </div>
     </section>
